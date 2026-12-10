@@ -7,7 +7,7 @@ cask "emlviewer" do
   desc "Minimalist .eml viewer for macOS"
   homepage "https://github.com/noma4i/emlviewer"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :sonoma
 
   app "EMLViewer.app"
 
