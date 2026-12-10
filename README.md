@@ -4,7 +4,7 @@
 
 # EML/MSG Viewer
 
-Open `.eml` and Outlook `.msg` files on your Mac without a mail client. The app is sandboxed, requires no account, and collects no data.
+Open `.eml` and Outlook `.msg` files on your Mac without a mail client. The app requires no account and collects no data.
 
 <p align="center">
   <a href="AppStore/previews/en-US/preview.mp4"><img src="AppStore/previews/en-US/preview.gif" alt="EML/MSG Viewer demo" width="720"></a>
@@ -68,7 +68,7 @@ make test
 
 ## Privacy
 
-The app is sandboxed and has no analytics. Remote images can be blocked in Settings.
+The app has no analytics. Remote images can be blocked in Settings.
 
 ## Links
 
