@@ -25,10 +25,6 @@ Open `.eml` and Outlook `.msg` files on your Mac without a mail client. The app 
 
 ## Install
 
-### Mac App Store
-
-[Download from the Mac App Store](https://apps.apple.com/app/id6762357866).
-
 ### Homebrew
 
 ```bash
